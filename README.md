@@ -1,4 +1,4 @@
-## Hi there 👋
+## yes, this is for a cs assignment.
 
 <!--
 **aCubedNumber/aCubedNumber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
